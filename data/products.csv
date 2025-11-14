@@ -1,0 +1,6 @@
+product_id,name,category_id,price,sku
+1,T-Shirt,1,15.00,SKU-TS-001
+2,Smartwatch,2,120.00,SKU-SW-002
+3,Earbuds,2,35.00,SKU-EB-003
+4,Coffee Mug,3,8.50,SKU-MG-004
+5,Running Shoes,1,55.00,SKU-RS-005

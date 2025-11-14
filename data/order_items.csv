@@ -1,0 +1,6 @@
+order_item_id,order_id,product_id,quantity,unit_price
+1,1,1,2,15
+2,1,4,1,8.5
+3,2,2,1,120
+4,2,3,1,35
+5,3,5,1,55

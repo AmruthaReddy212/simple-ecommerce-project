@@ -1,0 +1,4 @@
+order_id,customer_id,order_date,status,total_amount
+1,1,2024-02-11,completed,0
+2,3,2024-02-15,completed,0
+3,2,2024-02-20,completed,0
